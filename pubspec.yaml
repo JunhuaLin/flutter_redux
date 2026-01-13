@@ -1,0 +1,19 @@
+name: flutter_redux
+description: A set of utility Widgets that Provide and Connect to a Redux Store。pub库地址：http://pub.futuoa.com
+version: 1.0.0
+homepage: https://github.com/JunhuaLin/flutter_redux
+publish_to: 
+
+environment:
+  sdk: '>=2.12.0 <3.0.0'
+
+dependencies:
+  redux: '>=5.0.0 <6.0.0'
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  pedantic: ^1.10.0
+  flutter_test:
+    sdk: flutter
+  mockito: ^5.0.0
